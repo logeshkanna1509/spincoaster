@@ -1,2 +1,4 @@
 # spincoaster
 Secured dasboard for a VFD system (Operational Technology)
+
+Spin Coaster is a local-only ESP32 touchscreen dashboard for programmable variable-frequency drive (VFD) control in spin-coating systems that limits network exposure by exposing no network control interface and sending commands over wired connections. Operators can build 30-step programs with firmware-validated speeds, monitor commanded RPM, initiate runs via an explicit Start command, and trigger a latched software stop requiring a manual reset before restarting. For fail-safe operation, any detected communication-module fault immediately releases the run relay and blocks restarts until the operator resets the fault and presses Start, while future security roadmap goals include ESP32 Secure Boot, signed firmware updates, and PIN-protected access to VFD controls.
